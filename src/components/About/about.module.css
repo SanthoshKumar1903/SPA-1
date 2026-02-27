@@ -1,0 +1,58 @@
+.aboutWrapper {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.aboutWave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/stacked-peaks.svg'); /* Replace with your SVG path */
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: 100% auto;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .aboutWave {
+    background-size: 120% auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .aboutWrapper {
+    padding: 20px 0;
+  }
+  
+  .aboutWave {
+    background-size: 180% auto;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .aboutWave {
+    background-size: 250% auto;
+  }
+}
+
+/* Extra small mobile */
+@media (max-width: 375px) {
+  .aboutWave {
+    background-size: 300% auto;
+  }
+}
+
+/* Ensure content stays above wave */
+.aboutWrapper .container {
+  position: relative;
+  z-index: 3;
+}
