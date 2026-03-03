@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import { Container, Row, Col } from "reactstrap";
+import { Container, Row, Col, Button } from "reactstrap";
 
 // Importing images
 import service1 from "@/images/quality.png";
@@ -65,22 +65,22 @@ const services = [
 
 const Services = () => {
   return (
-    <section className="py-4" style={{ backgroundColor: "#ffffff" }}>
+    <section id="services" className="py-4" style={{ backgroundColor: "#ffffff" }}>
       <Container>
         {/* Minimal Header - Takes less vertical space */}
         <Row className="mb-4 text-center">
           <Col>
-            <h3 
+            <h2 
               className="fw-semibold mb-1" 
               style={{ 
                 fontSize: "1.75rem", 
                 color: "#1e293b"
               }}
             >
-              Our Services
-            </h3>
+              Our <span style={{ color: "#0071BB"}}>Services</span>
+            </h2>
             <p 
-              className="text-secondary small" 
+              className="mb-3 small" 
               style={{ maxWidth: "500px", margin: "0 auto" }}
             >
               IT solutions for your business
@@ -170,16 +170,14 @@ const Services = () => {
         {/* Minimal CTA - Just a simple button */}
         <Row className="mt-4 pt-2">
           <Col className="text-center">
-            <button
-              className="btn btn-primary px-4 py-2 rounded-pill"
-              style={{
-                fontSize: "1rem",
-                fontWeight: "500",
-                boxShadow: "0 8px 16px -6px rgba(61, 139, 255, 0.4)"
-              }}
-            >
+            <Button
+              color="dark"
+              className="px-4 py-2 rounded-pill"
+              style={{ padding: "10px 24px", fontSize: "0.95rem" }}
+              href="#contact"
+              >
               Contact Us
-            </button>
+            </Button>
           </Col>
         </Row>
       </Container>

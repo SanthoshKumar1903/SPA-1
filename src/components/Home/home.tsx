@@ -5,7 +5,7 @@ import heroimg from '@/images/repair.jpg'
 
 export default function HomePage() {
   return (
-    <section className={styles.heroWrapper} style={{ marginTop: 0, paddingTop: 0}}>
+    <section id="home" className={styles.heroWrapper} style={{ marginTop: 0, paddingTop: 0}}>
       <Container>
         <Row className="align-items-center">
           {/* Left content */}
@@ -19,10 +19,10 @@ export default function HomePage() {
               years of industry experience.
             </p>
             <div className="d-flex gap-2 flex-wrap">
-              <Button color="dark" style={{ padding: "10px 24px", fontSize: "0.95rem" }}>
+              <Button color="dark" style={{ padding: "10px 24px", fontSize: "0.95rem" }} href="#products">
                 Explore Products
               </Button>
-              <Button outline color="light" style={{ padding: "10px 24px", fontSize: "0.95rem" }}>
+              <Button outline color="light" style={{ padding: "10px 24px", fontSize: "0.95rem" }} href="#contact">
                 Contact Us
               </Button>
             </div>

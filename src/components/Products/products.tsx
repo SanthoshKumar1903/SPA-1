@@ -13,7 +13,7 @@ import ramImage from "@/images/ram.jpeg";
 import hardDriveImage from "@/images/hard drive.jpg";
 import motherboardImage from "@/images/mother.jpg";
 import powerSupplyImage from "@/images/smps.webp";
-import gpuImage from "@/images/gpu.avif";
+import gpuImage from "@/images/gpu.jpg";
 import coolingSystemImage from "@/images/cooling.webp";
 
 const products = [
@@ -147,14 +147,14 @@ const ProductPreview = () => {
   };
 
   return (
-    <section className="py-5 bg-white">
+    <section id="products" className="py-5 bg-white">
       <Container>
         {/* Header */}
         <Row className="mb-4 text-center">
           <Col>
-            <h3 className="fw-semibold mb-1" style={{ fontSize: "1.75rem", color: "#1e293b" }}>
+            <h2 className="fw-semibold mb-1" style={{ fontSize: "1.75rem", color: "#1e293b" }}>
               Our <span style={{ color: "#3d8bff" }}>Products</span>
-            </h3>
+            </h2>
             <p className="text-secondary small" style={{ maxWidth: "500px", margin: "0 auto" }}>
               Premium hardware components and peripherals
             </p>
@@ -207,9 +207,9 @@ const ProductPreview = () => {
 
         {/* Product Name & Peek Bar */}
         <div className="mt-4 text-center">
-          <h2 className="h3 fw-bold mb-2" style={{ color: "#1e293b" }}>
+          <h3 className="h3 fw-bold mb-2" style={{ color: "#1e293b" }}>
             {products[activeIndex].name}
-          </h2>
+          </h3>
           
           {/* Peek View - Always visible */}
           {!isDrawerOpen && (

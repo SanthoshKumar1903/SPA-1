@@ -2,7 +2,7 @@ import React from "react";
 
 const Contact = () => {
     return (
-        <section className="py-5 bg-white">
+        <section id="contact" className="py-5 bg-white">
             <div className="container">
                 {/* Header - matching other components */}
                 <div className="text-center mb-5">
@@ -12,7 +12,6 @@ const Contact = () => {
                     <p className="text-secondary small" style={{ maxWidth: "500px", margin: "0 auto" }}>
                         Get in touch with our team
                     </p>
-                    <div style={{ width: "60px", height: "3px", background: "#3d8bff", margin: "12px auto 0" }} />
                 </div>
 
                 <div className="row g-4">
@@ -80,7 +79,7 @@ const Contact = () => {
                                                 <i className="bi bi-envelope" style={{ fontSize: "0.9rem" }}></i>
                                             </div>
                                             <p className="small fw-medium mb-0" style={{ fontSize: "0.7rem", color: "#1e293b" }}>Email</p>
-                                            <p className="small mb-0" style={{ fontSize: "0.7rem", color: "#475569" }}>intelixent@gmail.com</p>
+                                            <p className="small mb-0" style={{ fontSize: "0.7rem", color: "#475569" }}>aritsolutions@gmail.com</p>
                                         </div>
                                     </div>
                                 </div>
